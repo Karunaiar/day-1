@@ -1,2 +1,3 @@
 # day-1
-this is my first repos
+This is my first repos
+Author-Karuna
